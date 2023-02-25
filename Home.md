@@ -24,9 +24,10 @@ Download Here: [Community Modern Package v2.24](https://github.com/BroadcastGG/O
 Once you've downloaded the latest release, run the `.exe`. 
 
 >When running the program you will likely get a windows warning saying "Windows protected your PC". Click on <kbd>More info</kbd> double check the .exe name as the one matching the Github file. Once verified, then click <kbd>Run anyway</kbd>.
-{.is-warning}
 
-![2021.01.18_installer.png](/2021.01.18_installer.png)
+![2021 01 18_installer](https://user-images.githubusercontent.com/27934886/221328832-3f3ebc1d-749c-4d89-8214-0e84fcf66fcb.png)
+
+
 - The above window should launch. Select the destination folder where you want broadcast related files stored. The location or drive shouldn't matter.
 - Click <kbd>Install</kbd>!
 
@@ -35,15 +36,14 @@ After the installation is complete, OBS Studio, the BGG Local Server (preview be
 
 In order to make the new overlay compatible with OBS v24 and up, a local webserver  needs to be run in order for formatting to work correctly in OBS. **Absolutely no information is collected or sent with this**.
 
+![2020 12 12_modern_launcher_web_server](https://user-images.githubusercontent.com/27934886/221328876-70e193aa-d85d-472b-87ee-e9592f23dfcb.png)
 
-![2020.12.12_modern_launcher_web_server.png](/2020.12.12_modern_launcher_web_server.png)
 
 # Reopening After Installed
 To relaunch everything after already installed, make sure OBS Studio, the webserver, and OW Scoreboard tool are closed. Then find the `launcher.bat` file in the installation directory and double click it. 
 
+![2021 01 18_launcher_bat](https://user-images.githubusercontent.com/27934886/221328888-0782b4f0-47f3-47b4-9c6a-1cf3e2df0c96.png)
 
-
-![2021.01.18_launcher_bat.png](/2021.01.18_launcher_bat.png)
 # Using the Tool
 The `Overwatch Scoreboard Tool.exe` is the way to change your dynamic elements within the broadcast and its design. There are four tabs:
 - **Match**: Team, team colors, player names, heroes, roles, maps, scores 
@@ -52,44 +52,43 @@ The `Overwatch Scoreboard Tool.exe` is the way to change your dynamic elements w
 - **Bracket**: Team listing, record, and bracket
 
 ## Match Tab
-
-![broadcasttool.png](/broadcasttool.png)
+![broadcasttool](https://user-images.githubusercontent.com/27934886/221328898-4847c936-5771-44de-b439-6db5a4940f2d.png)
 
 1. Put in your **Team Names** in the corresponding spots for Team 1 and Team 2. Note that if you need to swap sides during the match, simply click the <kbd>Swap</kbd> button and then click <kbd>Update</kbd>
 2. If you have player information, enter their **names**, select the **hero**, and **role** under the corresponding team. Once you're done, click the <kbd>Update</kbd> button.
 3. Enter in the **maps or map type placeholders** (Control, Hybrid, Assault, or Escort). The tool and package are able to handle up to 7 maps and will only show as many spots as are NOT blank. For example in the above image, only 5 maps will be shown (see map scene below)
 
 ## General Tab
-![broadcast_tool_tab_general.png](/broadcast_tool_tab_general.png)
+![broadcast_tool_tab_general](https://user-images.githubusercontent.com/27934886/221328918-f5258588-3355-4810-b557-6efb59520846.png)
 
 - `Message`: Enter the **name of your event**
 - `Host`, `Caster1`, `Caster 2`: enter your **talent names** under each corresponding text box. For the Modern Package currently only the Host, Caster1, and Caster2 are utilized in scenes
 - `Utility1` - `Utility4`: Show the **match schedule** for the day on the **Away** scene which contains the bracket
 
->### Match References (Utility 1-4)
-> Winners Bracket:
-> Round 1: `r1m1`, `r1m2`, `r1m3`, `r1m4`, `r1m5`, `r1m6`, `r1m7`, `r1m8`
-> Quarterfinals: `qfm1`, `qfm2`, `qfm3`, `qfm4`
-> Semifinals: `sfm1`, `sfm2`
-> Winner Finals: `wfm1`
-> Third Place: `tpm1`
-> Grand Finals `gf1m1`, `gf2m1`
->
-> **Losers Bracket:**
-> Losers Round 1: `lr1m1`, `lr1m2`, `lr1m3`, `lr1m4`
-> Losers Round 2: `lr2m1`, `lr2m2`, `lr2m3`, `lr2m4`
-> Losers Round 3: `lr3m1`, `lr3m2`
-> Losers Round 4: `lr4m1`, `lr4m2`
-> Losers Semifinals: `lsfm1`
-> Losers Finals: `lfm1` 
->
-> *Utility 5-8 are placeholders for a scene such as the "next broadcast" or alternate schedule scene to be built in the future*
-{.is-info}
+### Match References (Utility 1-4)
+**Winners Bracket:**
+> - Round 1: `r1m1`, `r1m2`, `r1m3`, `r1m4`, `r1m5`, `r1m6`, `r1m7`, `r1m8`
+> - Quarterfinals: `qfm1`, `qfm2`, `qfm3`, `qfm4`
+> - Semifinals: `sfm1`, `sfm2`
+> - Winner Finals: `wfm1`
+> - Third Place: `tpm1`
+> - Grand Finals `gf1m1`, `gf2m1`
+
+**Losers Bracket:**
+> - Losers Round 1: `lr1m1`, `lr1m2`, `lr1m3`, `lr1m4`
+> - Losers Round 2: `lr2m1`, `lr2m2`, `lr2m3`, `lr2m4`
+> - Losers Round 3: `lr3m1`, `lr3m2`
+> - Losers Round 4: `lr4m1`, `lr4m2`
+> - Losers Semifinals: `lsfm1`
+> - Losers Finals: `lfm1` 
+
+Note: Utility 5-8 are placeholders for a scene such as the "next broadcast" or alternate schedule scene to be built in the future
 
 
-- `Utility 15` - `Utility-18`: Descriptions of the corresponding matches designated in `Utility 1` - `Utility 4` as below:
+`Utility 15` - `Utility-18`: Descriptions of the corresponding matches designated in `Utility 1` - `Utility 4` as below:
+
  <p align="center">
-  <img align="center" src="/utility15-18.png"> ➡ <img align="center" width ="640" height ="360" src="/scene_away_example1.png"> 
+  <img align="center" src="https://user-images.githubusercontent.com/27934886/221328998-2dc22c88-abb6-461e-bda3-61203e8dffb0.png"> ➡ <img align="center" width ="640" height ="360" src="https://user-images.githubusercontent.com/27934886/221329029-ad7ce27e-e5bb-435f-8532-0657a6bb22ea.png"> 
 </p>
 
 
