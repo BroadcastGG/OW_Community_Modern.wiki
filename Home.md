@@ -350,4 +350,4 @@ This project is completely free and open source. Contributing helps offset costs
 ![supporttheproject](https://user-images.githubusercontent.com/27934886/221331884-40567f7b-0aae-49a8-ae3d-05c3f6ae800a.png)(https://www.paypal.com/donate?hosted_button_id=VJTQRPQ88WAS6)
 
 
-  [![supporttheproject.png](/supporttheproject.png){.align-center}](https://www.paypal.com/donate?hosted_button_id=VJTQRPQ88WAS6)
+[![image](https://user-images.githubusercontent.com/27934886/215299799-a018b1b0-9df9-4ee6-a3aa-e5d18f1b5f53.png)](https://www.paypal.com/donate?hosted_button_id=VJTQRPQ88WAS6)
