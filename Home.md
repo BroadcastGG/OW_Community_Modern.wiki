@@ -339,10 +339,6 @@ And the inputs on the `Bracket` tab
 
 ## Have any other questions? 
   Come through to the `#bgg-tools` channel in our [Discord](https://www.discord.gg/broadcastgg)  
-  
-  # Support The Project!
-This project is completely free and open source. Contributing helps offset costs of web hosting and annual taxes (which is being paid for out of pocket right now). 
-  
-  **Want something in the tool? Contribute to a Feature Bounty!** 
-  In contributing, you can identify a desired feature for the tool and package. For example, if you really want to see a Rocket League format, there will be a bounty for adding a new format where the person who contributes the Rocket League compatible package will get paid out. Add your request to the text of the donation and feel free to follow up with MooshuBeef#1337 [in the Discord](https://discord.gg/broadcastgg)
+ 
+
 
